@@ -39,6 +39,15 @@ const factionData: FactionData = {
     faction4: { name: "N/A", total: 0 },
     faction5: { name: "N/A", total: 0 },
   },
+  tes: {
+    neutral: { name: "Neutral", total: 25 },
+    special: { name: "Special", total: 18 },
+    faction1: { name: "Empire of Cyrodiil", total: 99 },
+    faction2: { name: "Guilds of Tamriel", total: 96 },
+    faction3: { name: "Nations of Nirn", total: 113 },
+    faction4: { name: "Realms of Oblivion", total: 101 },
+    faction5: { name: "Houses of Morrowind", total: 107 },
+  },
 };
 
 // Returns the faction name and total cards for a given game version and faction
@@ -68,6 +77,8 @@ export function getTotalChallenges(gameVersion: string): number {
       return 62;
     case "e33":
       return 57;
+    case "tes":
+      return 57;
     default:
       return 0;
   }
@@ -78,4 +89,5 @@ export const theme: Record<string, string> = {
   got: "#969696",
   lotr: "#ffb21a",
   e33: "#d4b993",
+  tes: "#c88a60",
 };

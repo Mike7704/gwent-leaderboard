@@ -67,6 +67,7 @@ export default function Home() {
               <option value="got">Game of Thrones</option>
               <option value="lotr">Lord of the Rings</option>
               <option value="e33">Expedition 33</option>
+              <option value="tes">The Elder Scrolls</option>
             </select>
             <select
               value={timeRange}
